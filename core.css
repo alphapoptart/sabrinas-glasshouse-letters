@@ -287,3 +287,7 @@ input.slider::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20p
 input.slider::-moz-range-thumb{width:20px;height:20px;border-radius:99px;background:var(--green);
   border:3px solid #fff;box-shadow:0 2px 5px rgba(0,0,0,.22);cursor:pointer;border-width:3px}
 .small{font-size:11px;color:var(--ink2);font-weight:700}
+
+/* Match the estate's original quiet palette; only shown while offline. */
+#garden-offline { margin:0; padding:.42rem .7rem; text-align:center; background:#f6f0d9; color:#234739; border-bottom:1px solid #c9b985; font-size:.78rem; line-height:1.35; }
+#garden-offline[hidden] { display:none; }
